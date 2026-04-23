@@ -1,0 +1,13 @@
+name: Reusable Workflow
+
+on:
+  workflow_call:
+
+jobs:
+  print-context:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print branch this workflow was called from
+        run: |
+          echo "This reusable workflow was called from branch/ref: ${{ github.ref }}"
